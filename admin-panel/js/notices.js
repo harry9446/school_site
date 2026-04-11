@@ -1,0 +1,3 @@
+requireAuth();bindCommon();
+view.innerHTML=`<section class='card'><h3>Notice Management</h3><form id='nf' class='form-row'><input required placeholder='Title'><input type='date' required><input type='file' accept='.pdf'><button class='btn btn-primary'>Add Notice</button></form><div class='table-wrap'><table class='table'><thead><tr><th>Title</th><th>Date</th><th>Actions</th></tr></thead><tbody>${mock.notices.map(n=>`<tr><td>${n.title}</td><td>${n.date}</td><td>${rowActions(n.id,['edit','delete'])}</td></tr>`).join('')}</tbody></table></div></section>`;
+document.getElementById('nf').onsubmit=e=>{e.preventDefault();toast('Notice added');e.target.reset()};

@@ -1,0 +1,4 @@
+@media (max-width: 860px){
+  .hero { grid-template-columns: 1fr; }
+  .nav-links { max-height: 180px; overflow-y: auto; }
+}

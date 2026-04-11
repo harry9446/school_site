@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stxaviersbasantpur.edu.in/sitemap.xml

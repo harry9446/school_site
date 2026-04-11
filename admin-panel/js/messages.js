@@ -1,0 +1,2 @@
+requireAuth();bindCommon();
+view.innerHTML=`<section class='card'><h3>Messages</h3><div class='table-wrap'><table class='table'><thead><tr><th>Sender</th><th>Status</th><th>Actions</th></tr></thead><tbody>${mock.messages.map(m=>`<tr><td>${m.name}</td><td>${m.status}</td><td><button class='btn btn-muted'>Mark Read</button> <button class='btn btn-danger'>Delete</button></td></tr>`).join('')}</tbody></table></div></section>`;
