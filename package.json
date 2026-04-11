@@ -1,0 +1,9 @@
+{
+  "name": "st-xaviers-school-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "lint": "echo 'No linter configured yet'"
+  }
+}

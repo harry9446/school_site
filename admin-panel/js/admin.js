@@ -1,0 +1,5 @@
+function toast(msg,err=false){const t=document.getElementById('toast');if(!t)return;t.style.display='block';t.style.background=err?'#be2222':'#0f4c81';t.textContent=msg;setTimeout(()=>t.style.display='none',2000)}
+function loader(show){const l=document.getElementById('loader');if(l)l.style.display=show?'block':'none'}
+function rowActions(id,actions=['view','delete']){return actions.map(a=>`<button class='btn ${a==='delete'?'btn-danger':'btn-muted'}' data-action='${a}' data-id='${id}'>${a}</button>`).join(' ')}
+function renderPagination(el,page,totalPages,onChange){el.innerHTML=`<button class='btn btn-muted' ${page<=1?'disabled':''} data-p='${page-1}'>Prev</button> <span>Page ${page}/${totalPages||1}</span> <button class='btn btn-muted' ${page>=totalPages?'disabled':''} data-p='${page+1}'>Next</button>`;el.querySelectorAll('button[data-p]').forEach(b=>b.onclick=()=>onChange(Number(b.dataset.p)));}
+function bindCommon(){document.getElementById('logoutBtn')?.addEventListener('click',doLogout);document.getElementById('roleBadge')?.replaceChildren(document.createTextNode((getSession()||{}).role||'guest'));}

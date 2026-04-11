@@ -1,0 +1,7 @@
+.site-nav { position: fixed; top: 0; left: 0; right: 0; background: #fff; border-bottom: 1px solid #dde7f1; z-index: 90; }
+.nav-inner { max-width: 1200px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: .75rem 1rem; }
+.brand { font-weight: 800; color: #0f4c81; text-decoration: none; }
+.nav-links { display: flex; gap: .5rem; flex-wrap: wrap; }
+.nav-links a { text-decoration: none; color: #21374f; padding: .45rem .65rem; border-radius: 8px; font-size: .95rem; display:flex; align-items:center; gap:.45rem; }
+.nav-links a i{ font-size:18px; width:18px; text-align:left; }
+.nav-links a.active,.nav-links a:hover { background: #eff5fc; }
